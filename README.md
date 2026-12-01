@@ -30,4 +30,4 @@ I architect and ship production-grade web, mobile, and AI-powered systems—rang
 - **Business Inquiries:** [info@itechsmartly.com](mailto:info@itechsmartly.com)
 - **Direct Email:** [iykeslim01@gmail.com](mailto:iykeslim01@gmail.com)
 - **LinkedIn:** [linkedin.com/in/ikechukwu-michael-577970208](https://www.linkedin.com/in/ikechukwu-michael-577970208/)
-```[cite: 15]
+```
