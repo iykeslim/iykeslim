@@ -24,5 +24,5 @@ I architect and ship production-grade web, mobile, and AI-powered systems—from
 
 #### Connect
 - **Agency & Consulting:** [itechsmartly.com](https://itechsmartly.com)
-- **Email:** [iykeslim01@gmail.com](mailto:iykeslim01@gmail.com)
-- **LinkedIn:** [linkedin.com/in/iykeslim](https://www.linkedin.com/in/iykeslim)
+- **Email:** [iykeslim01@gmail.com](mailto:info@itechsmartly.com)
+- **LinkedIn:** [linkedin.com/in/iykeslim]([https://www.linkedin.com/in/iykeslim](https://www.linkedin.com/in/ikechukwu-michael-577970208/))
